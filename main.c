@@ -16,10 +16,17 @@ int mul(int x, int y)
     return x*y;
 }
 
+double divison(double x, double y){
+    return x/y;
+}
+int mod(int x, int y){
+    return x%y;
+}
+
 int main()
 {
     int (*operation)(int, int);
-
+    double (*op)(double,double);
     operation = add;
     printf("Sum = %d \n", operation(2,3));
 
@@ -29,5 +36,9 @@ int main()
     operation = mul;
     printf("Product = %d \n", operation(5,2));
 
+    operation = mod;
+    printf("Mod = %d\n", operation(10,2));
+    op = divison;
+    printf("Div = %0.2f\n", op(10,2));
     return 0;
 }
