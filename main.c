@@ -16,12 +16,19 @@ int mul(int x, int y)
     return x*y;
 }
 
-double divison(double x, double y){
-    return x/y;
-}
 int mod(int x, int y){
     return x%y;
 }
+
+int is_greater(int x, int y){
+    return x > y?x:y;
+
+}
+
+double divison(double x, double y){
+    return x/y;
+}
+
 
 int main()
 {
@@ -37,7 +44,11 @@ int main()
     printf("Product = %d \n", operation(5,2));
 
     operation = mod;
-    printf("Mod = %d\n", operation(10,2));
+    printf("Mod = %d\n", operation(5,2));
+
+    operation = is_greater;
+    printf("Greater = %d\n", operation(5,3));
+
     op = divison;
     printf("Div = %0.2f\n", op(10,2));
     return 0;
